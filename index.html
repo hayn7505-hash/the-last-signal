@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a1b">
+
+  <meta name="description" content="ما بعد الصمت - لعبة بقاء وعالم مفتوح بعد انهيار الحضارة.">
+
+  <title>الأشارة الأخيرة | THE LAST SIGNAL</title>
+
+  <link rel="stylesheet" href="./src/style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+
+<body>
+
+<div id="game">
+
+  <div class="brand">
+    <div class="brand-title">الأشارة الأخيرة</div>
+    <div class="brand-sub">THE LAST SIGNAL • PROTOTYPE 01</div>
+  </div>
+
+  <section class="status-panel">
+
+    <div class="status-row">
+      <span>الصحة</span>
+      <div class="bar"><i id="healthBar" class="health"></i></div>
+      <b id="healthValue">100</b>
+    </div>
+
+    <div class="status-row">
+      <span>الجوع</span>
+      <div class="bar"><i id="hungerBar" class="hunger"></i></div>
+      <b id="hungerValue">100</b>
+    </div>
+
+    <div class="status-row">
+      <span>العطش</span>
+      <div class="bar"><i id="thirstBar" class="thirst"></i></div>
+      <b id="thirstValue">100</b>
+    </div>
+
+  </section>
+
+  <div class="objective">
+    <div class="eyebrow">المهمة الحالية</div>
+    <strong>اعثر على مؤن في المنطقة المهجورة</strong>
+    <small id="objectiveProgress">
+      اجمع الطعام والماء لتبقى على قيد الحياة.
+    </small>
+  </div>
+
+  <div id="interaction" class="interaction hidden">
+    اضغط <kbd>E</kbd> للتفاعل
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <div class="inventory">
+    <div class="inventory-title">الحقيبة</div>
+    <div><span>طعام</span><b id="foodCount">0</b></div>
+    <div><span>ماء</span><b id="waterCount">0</b></div>
+    <div><span>خشب</span><b id="woodCount">0</b></div>
+  </div>
+
+  <div class="controls">
+    <b>التحكم</b>
+    <span>W A S D <small>الحركة</small></span>
+    <span>الماوس <small>تغيير الاتجاه</small></span>
+    <span>E <small>جمع الموارد</small></span>
+    <span>Shift <small>الركض</small></span>
+  </div>
+
+  <div id="intro" class="intro">
+
+    <div class="intro-card">
+
+      <div class="intro-kicker">
+        بعد سبعة أشهر من الانطفاء
+      </div>
+
+      <h1>الأشارة الأخيرة</h1>
+
+      <p>
+        لم يعد العالم كما كان.
+        الكهرباء انقطعت، المدن فرغت،
+        والطرق لم تعد تقود إلى أي مكان آمن.
+      </p>
+
+      <p>
+        أنت آدم.
+        والليلة، عليك أن تجد ما يكفي لتعيش يوماً آخر.
+      </p>
+
+      <button id="startButton">
+        ابدأ الاستكشاف
+      </button>
+
+      <small>
+        أفضل تجربة باستخدام الكمبيوتر ولوحة المفاتيح والماوس.
+      </small>
+
+    </div>
+
+  </div>
+
+  <div class="crosshair">+</div>
+
+  <div class="location">
+    ضواحي المدينة <span>•</span> اليوم الأول
+  </div>
+
+  <div id="clock" class="clock">07:30</div>
+
+</div>
+
+<script type="module" src="./src/main.js"></script>
+
+</body>
+</html>
